@@ -1,0 +1,37 @@
+<%- layout("layouts/boilerplate")%>
+<div class="home-page">
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Welcome to ChatApp 💬</h1>
+        <p>Connect with friends. Join conversations. Chat in real-time.</p>
+        <% if (!currUser) {%>
+        <a href="/signup" class="btn btn-primary">Get Started</a>
+        <a href="/login" class="btn btn-secondary">Login</a>
+        <%}%>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features">
+        <h2>Why Choose ChatApp?</h2>
+
+        <div class="feature-box">
+            <h3>⚡ Real-Time Messaging</h3>
+            <p>Instant chat with seamless communication experience.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🔒 Secure & Private</h3>
+            <p>Your conversations stay protected and encrypted.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🌍 Connect Anywhere</h3>
+            <p>Chat with friends anytime, from any device.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2026 ChatApp | Built with ❤️ using Node.js
+    </div>
+</div>
